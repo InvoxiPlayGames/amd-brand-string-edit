@@ -1,0 +1,9 @@
+[package]
+name = "amd-brand-string-edit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+log = "0.4.27"
+uefi = { version = "0.35.0", features = ["logger", "panic_handler"] }
+x86 = "0.52.0"
